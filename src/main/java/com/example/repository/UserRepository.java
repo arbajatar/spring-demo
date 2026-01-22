@@ -8,7 +8,7 @@ import java.util.List;
 @Repository
 public class UserRepository {
 
-    private DatabaseConnection db;
+    private final DatabaseConnection db;
 
     public UserRepository(DatabaseConnection db){
         this.db=db;
