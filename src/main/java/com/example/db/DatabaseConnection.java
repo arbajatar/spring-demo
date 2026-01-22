@@ -8,10 +8,10 @@ public class DatabaseConnection {
     private List<String> users;
 
     public void init(){
-        users = new ArrayList<String>();
+        users = new ArrayList<>();
         System.out.println("database connected");
     }
-    public List<String> getUsers(){
+    public List<> getUsers(){
         return users;
     }
     public void addUser(String user){
