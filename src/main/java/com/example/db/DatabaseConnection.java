@@ -11,7 +11,8 @@ public class DatabaseConnection {
         users = new ArrayList<>();
         System.out.println("database connected");
     }
-    public List<> getUsers(){
+    
+    public List<String> getUsers(){
         return users;
     }
     public void addUser(String user){
